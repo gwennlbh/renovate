@@ -41,15 +41,23 @@
 				"gradle"
 			]
 		},
-  {
-   "groupName": "Svelte",
-   "description": "Group svelte package updates",
-   "matchPackageNames" [
-    "@sveltejs/*",
-    "svelte",
-    "*-plugin-svelte",
-    "svelte-check"
-   ]
-  }
+		{
+			"groupName": "Svelte",
+			"description": "Group all official Svelte packages",
+			"matchPackageNames": [
+				"@sveltejs/*",
+				"svelte",
+				"*-plugin-svelte",
+				"svelte-check"
+			]
+		},
+		{
+			"groupName": "MSW",
+			"description": "Group msw with its plugins",
+			"matchPackageNames": [
+				"msw",
+				"@msw/*"
+			]
+		}
 	]
 }

@@ -40,6 +40,15 @@
 				"com.android.tools.build:gradle",
 				"gradle"
 			]
-		}
+		},
+  {
+   "groupName": "Svelte",
+   "description": "Group svelte package updates",
+   "matchPackageNames" [
+    "@sveltejs/*",
+    "svelte",
+    "*-plugin-svelte",
+    "svelte-check"
+   ]
 	]
 }

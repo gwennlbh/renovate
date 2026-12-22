@@ -58,6 +58,14 @@
 				"msw",
 				"@msw/*"
 			]
+		},
+		{
+			"groupName": "Maplibre",
+			"description": "Group maplibre with its bindings packages (Svelte bindings only for now)",
+			"matchPackageNames": [
+				"svelte-maplibre",
+				"maplibre-gl"
+			]
 		}
 	]
 }
